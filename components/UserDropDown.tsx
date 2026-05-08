@@ -59,7 +59,7 @@ const UserDropDown = () => {
                 </DropdownMenuLabel>
                 <DropdownMenuSeparator className="bg-gray-600"/>
                 <DropdownMenuItem  onClick={handleSignOut} className={"text-gray-100 text-md font-medium focus:bg-transparent focus:text-yellow-500 transition-colors cursor-pointer"}>
-                    <LogOut className="mr-2 h-4 w-4 "/>
+                    <LogOut className="mr-2 h-4 w-4 hidden sm:block"/>
                     Logout
                 </DropdownMenuItem>
                 <DropdownMenuSeparator className="hidden sm:block bg-gray-600"/>
